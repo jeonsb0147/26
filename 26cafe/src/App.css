@@ -1,0 +1,43 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  background-color: rgb(128, 66, 25);
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: beige;
+  margin: 20px 0px;
+}
+button {
+  background-color: #1d1d1d;
+  color: beige;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 3px 5px;
+  margin: 0px 5px 10px;
+}
+p {
+  color: beige;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.me2 {
+  width: 400px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mp {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+img {
+  width: 100px;
+  height: 100px;
+}
