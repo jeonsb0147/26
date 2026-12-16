@@ -68,13 +68,13 @@ img {
   object-fit: cover;
 }
 .bg1 {
-  background-image: url(img/sub_visual_topview01.jpg);
+  background-image: url(/img/sub_visual_topview01.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
 }
 .bg2 {
-  background-image: url(img/sub_visual_topview04.jpg);
+  background-image: url(/img/sub_visual_topview04.jpg);
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
