@@ -1,0 +1,118 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+body {
+  background-color: rgb(128, 66, 25);
+}
+h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: beige;
+  margin: 20px 0px;
+}
+button {
+  background-color: #1d1d1d;
+  color: beige;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 3px 5px;
+  margin: 0px 5px 10px;
+}
+p {
+  color: beige;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.me2 {
+  width: 400px;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.mp {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+img {
+  width: 100px;
+  height: 100px;
+}
+.visual {
+  height: 400px;
+  margin-bottom: 50px;
+  position: relative;
+}
+.visual p {
+  font-size: 2rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 99;
+  color: Brown;
+  font-weight: bold;
+}
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bg1 {
+  background-image: url(/img/sub_visual_topview01.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.bg2 {
+  background-image: url(/img/sub_visual_topview04.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+h1 {
+  color: beige;
+  cursor: pointer;
+}
+header {
+  background-color: darkred;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 30px;
+}
+.menu {
+  display: flex;
+  gap: 20px;
+}
+li {
+  color: beige;
+  cursor: pointer;
+}
