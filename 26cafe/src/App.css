@@ -44,6 +44,17 @@ img {
 .visual {
   height: 400px;
   margin-bottom: 50px;
+  position: relative;
+}
+.visual p {
+  font-size: 2rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 99;
+  color: Brown;
+  font-weight: bold;
 }
 .swiper {
   width: 100%;
