@@ -1,7 +1,20 @@
+import React, { useRef, useState } from "react";
+// Import Swiper React components
+import { Swiper, SwiperSlide } from "swiper/react";
+
+// Import Swiper styles
+import "swiper/css";
+import "swiper/css/pagination";
+import "swiper/css/navigation";
+
+// import required modules
+import { Autoplay, Pagination, Navigation } from "swiper/modules";
+
 import Menu from "./com/Menu";
 import "./App.css";
-import { useState } from "react";
 import data from "./data";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faMugHot } from "@fortawesome/free-solid-svg-icons";
 
 // const products = [
 //   { id: 1, name: "아메리카노", price: 3500, category: "커피" },
@@ -33,6 +46,28 @@ function App() {
   return (
     <>
       <div>
+        <div className="visual">
+          <p>
+            <FontAwesomeIcon icon={faMugHot} /> Dessert CAFE
+          </p>
+          <Swiper
+            spaceBetween={30}
+            centeredSlides={true}
+            autoplay={{
+              delay: 2500,
+              disableOnInteraction: false,
+            }}
+            pagination={{
+              clickable: true,
+            }}
+            navigation={true}
+            modules={[Autoplay, Pagination, Navigation]}
+            className="mySwiper"
+          >
+            <SwiperSlide className="bg1"></SwiperSlide>
+            <SwiperSlide className="bg2"></SwiperSlide>
+          </Swiper>
+        </div>
         <h2>카페 메뉴</h2>
         <button
           onClick={() => {
